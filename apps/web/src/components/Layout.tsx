@@ -105,7 +105,7 @@ export function Layout() {
           <span className="nav-count">{recent.length}</span>
         </Link>
         <div className="sidebar-footer">
-          <a href="https://github.com/HSG6/CodeKit" target="_blank" rel="noreferrer">
+          <a href="https://github.com/HSG6/CODEKIT" target="_blank" rel="noreferrer">
             <Github size={16} /> GitHub <ArrowUpRight size={13} />
           </a>
           <span>{t('Open source · v0.1')}</span>
@@ -156,7 +156,7 @@ export function Layout() {
             <Link to={`/${locale}/about`}>{t('About')}</Link>
             <Link to={`/${locale}/docs`}>{t('Documentation')}</Link>
             <Link to={`/${locale}/privacy`}>{t('Privacy')}</Link>
-            <a href="https://github.com/HSG6/CodeKit" target="_blank" rel="noreferrer">
+            <a href="https://github.com/HSG6/CODEKIT" target="_blank" rel="noreferrer">
               GitHub ↗
             </a>
           </div>

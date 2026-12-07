@@ -6,15 +6,15 @@
 
 **Everything developers need. One powerful workspace.**
 
-[![CI](https://github.com/HSG6/CodeKit/actions/workflows/ci.yml/badge.svg)](https://github.com/HSG6/CodeKit/actions/workflows/ci.yml)
-[![Security](https://github.com/HSG6/CodeKit/actions/workflows/security.yml/badge.svg)](https://github.com/HSG6/CodeKit/actions/workflows/security.yml)
+[![CI](https://github.com/HSG6/CODEKIT/actions/workflows/ci.yml/badge.svg)](https://github.com/HSG6/CODEKIT/actions/workflows/ci.yml)
+[![Security](https://github.com/HSG6/CODEKIT/actions/workflows/security.yml/badge.svg)](https://github.com/HSG6/CODEKIT/actions/workflows/security.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-245C49.svg)](LICENSE)
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6.svg)](https://www.typescriptlang.org/)
 [![Vite](https://img.shields.io/badge/Vite-7-646CFF.svg)](https://vite.dev/)
 
 CodeKit is an open-source developer ecosystem that brings code intelligence, GitHub exploration, npm analytics, API workflows, security review, design utilities, optional AI assistance, and local-first productivity tools into one focused workspace.
 
-[Documentation](https://github.com/HSG6/CodeKit/tree/main/docs) · [Contributing](CONTRIBUTING.md) · [Privacy](PRIVACY.md) · [Roadmap](ROADMAP.md) · [Security](SECURITY.md)
+[Documentation](https://github.com/HSG6/CODEKIT/tree/main/docs) · [Contributing](CONTRIBUTING.md) · [Privacy](PRIVACY.md) · [Roadmap](ROADMAP.md) · [Security](SECURITY.md)
 
 </div>
 

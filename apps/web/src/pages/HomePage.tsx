@@ -44,7 +44,7 @@ export function HomePage() {
               </Link>
               <a
                 className="button button-secondary button-large"
-                href="https://github.com/HSG6/CodeKit"
+                href="https://github.com/HSG6/CODEKIT"
                 target="_blank"
                 rel="noreferrer"
               >
@@ -307,7 +307,7 @@ export function HomePage() {
               'Use CodeKit freely. Read the source. Shape the roadmap. Every contribution makes the workspace better for everyone.'
             )}
           </p>
-          <a className="button button-primary" href="https://github.com/HSG6/CodeKit" target="_blank" rel="noreferrer">
+          <a className="button button-primary" href="https://github.com/HSG6/CODEKIT" target="_blank" rel="noreferrer">
             {t('Star on GitHub')}
             <ArrowUpRight size={16} />
           </a>

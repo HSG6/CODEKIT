@@ -15,7 +15,7 @@ export function DocsPage() {
         )}
       />
       <div className="docs-grid">
-        <a className="doc-card" href="https://github.com/HSG6/CodeKit#readme" target="_blank" rel="noreferrer">
+        <a className="doc-card" href="https://github.com/HSG6/CODEKIT#readme" target="_blank" rel="noreferrer">
           <BookOpen size={20} />
           <h3>{t('README & architecture')}</h3>
           <p>{t('Installation, scripts, project structure, and deployment guidance.')}</p>
@@ -25,7 +25,7 @@ export function DocsPage() {
         </a>
         <a
           className="doc-card"
-          href="https://github.com/HSG6/CodeKit/blob/main/CONTRIBUTING.md"
+          href="https://github.com/HSG6/CODEKIT/blob/main/CONTRIBUTING.md"
           target="_blank"
           rel="noreferrer"
         >
@@ -38,7 +38,7 @@ export function DocsPage() {
         </a>
         <a
           className="doc-card"
-          href="https://github.com/HSG6/CodeKit/blob/main/PRIVACY.md"
+          href="https://github.com/HSG6/CODEKIT/blob/main/PRIVACY.md"
           target="_blank"
           rel="noreferrer"
         >
@@ -115,7 +115,7 @@ export function StaticPage({ page }: { page: string }) {
       title: 'Contact',
       eyebrow: 'Get in touch',
       body: [
-        'For product questions, bug reports, and contribution proposals, use the GitHub issue tracker or discussion area for HSG6/CodeKit.',
+        'For product questions, bug reports, and contribution proposals, use the GitHub issue tracker or discussion area for HSG6/CODEKIT.',
         'Security reports should follow the private reporting process described in SECURITY.md.'
       ]
     },

@@ -6,13 +6,13 @@ This report records automated checks executed in the local development environme
 
 ## Automated coverage
 
-| Area | Coverage |
-| --- | --- |
-| Core utilities | JSON/XML/CSS/JavaScript transforms; JSON/CSV/config conversion; Base32/Base64URL/Hex/Unicode; diffs; durations; versions; hashes; WCAG contrast; SVG; secret scanning; `.env` validation; SSRF URL rules; Gitignore; cURL; JSON Lines; JSON string escaping; Roman numerals; Luhn; ISBN; IPv4; MAC normalization; Unix permissions; sensitive-text redaction |
-| API | Private/public IP classification, Fastify SSRF helper, health endpoint, AI request validation, truthful `503` when no AI provider is configured, proxy URL requirement, private-network blocking, non-HTTP protocol blocking |
-| VS Code extension | Base64 round trip, JSON formatting, commit-message helper |
-| Web | Favorites persistence/import, English/Arabic switching and RTL direction, localized tool-card rendering, 121-tool catalog integrity, generated sitemap and robots.txt coverage of every tool in both locales |
-| End to end | Desktop and mobile Chromium coverage for identity, command palette, local JSON transformation, Arabic/RTL, horizontal-overflow-free layout, language-switch routing, favorites persistence, and mobile navigation |
+| Area              | Coverage                                                                                                                                                                                                                                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Core utilities    | JSON/XML/CSS/JavaScript transforms; JSON/CSV/config conversion; Base32/Base64URL/Hex/Unicode; diffs; durations; versions; hashes; WCAG contrast; SVG; secret scanning; `.env` validation; SSRF URL rules; Gitignore; cURL; JSON Lines; JSON string escaping; Roman numerals; Luhn; ISBN; IPv4; MAC normalization; Unix permissions; sensitive-text redaction |
+| API               | Private/public IP classification, Fastify SSRF helper, health endpoint, AI request validation, truthful `503` when no AI provider is configured, proxy URL requirement, private-network blocking, non-HTTP protocol blocking                                                                                                                                 |
+| VS Code extension | Base64 round trip, JSON formatting, commit-message helper                                                                                                                                                                                                                                                                                                    |
+| Web               | Favorites persistence/import, English/Arabic switching and RTL direction, localized tool-card rendering, 121-tool catalog integrity, generated sitemap and robots.txt coverage of every tool in both locales                                                                                                                                                 |
+| End to end        | Desktop and mobile Chromium coverage for identity, command palette, local JSON transformation, Arabic/RTL, horizontal-overflow-free layout, language-switch routing, favorites persistence, and mobile navigation                                                                                                                                            |
 
 ## Commands
 

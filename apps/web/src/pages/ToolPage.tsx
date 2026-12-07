@@ -282,7 +282,7 @@ function LocalToolPage({ toolId, isLocal }: { toolId: string; isLocal: boolean }
               {t('Explore all tools')}
               <ArrowRight size={14} />
             </Link>
-            <a className="related-link" href="https://github.com/HSG6/CodeKit" target="_blank" rel="noreferrer">
+            <a className="related-link" href="https://github.com/HSG6/CODEKIT" target="_blank" rel="noreferrer">
               <Code2 size={15} />
               {t('View source')}
               <ExternalLink size={13} />

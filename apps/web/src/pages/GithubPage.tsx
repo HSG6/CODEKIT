@@ -24,7 +24,7 @@ export function GithubPage({ mode = 'github-profile-analyzer' }: { mode?: string
   const isSearch = mode === 'github-search';
   const isUsers = mode === 'github-user-search';
   const [input, setInput] = useState(
-    isRepo || isActions ? 'HSG6/CodeKit' : isProfile ? 'octocat' : isUsers ? 'torvalds' : ''
+    isRepo || isActions ? 'HSG6/CODEKIT' : isProfile ? 'octocat' : isUsers ? 'torvalds' : ''
   );
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');

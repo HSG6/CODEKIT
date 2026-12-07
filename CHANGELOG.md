@@ -37,5 +37,5 @@ All notable changes to CodeKit are documented here. The format follows [Keep a C
 - The server proxy blocks local and private network targets and rejects URL credentials.
 - Logs redact authorization headers, cookies, prompts, and user content.
 
-[Unreleased]: https://github.com/HSG6/CodeKit/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/HSG6/CodeKit/releases/tag/v0.1.0
+[Unreleased]: https://github.com/HSG6/CODEKIT/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/HSG6/CODEKIT/releases/tag/v0.1.0

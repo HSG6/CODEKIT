@@ -174,8 +174,8 @@ export const arabicTranslations: Record<string, string> = {
     'لا تستخدم وسيط API أو التكاملات للوصول إلى أنظمة غير مصرّح لك بها. تحقق من الاقتراحات والمخرجات المولدة قبل الاعتماد عليها.',
   'Get in touch': 'تواصل معنا',
   Contact: 'التواصل',
-  'For product questions, bug reports, and contribution proposals, use the GitHub issue tracker or discussion area for HSG6/CodeKit.':
-    'استخدم متتبع مشكلات GitHub أو منطقة النقاش في `HSG6/CodeKit` لأسئلة المنتج وتقارير الأخطاء ومقترحات المساهمة.',
+  'For product questions, bug reports, and contribution proposals, use the GitHub issue tracker or discussion area for HSG6/CODEKIT.':
+    'استخدم متتبع مشكلات GitHub أو منطقة النقاش في `HSG6/CODEKIT` لأسئلة المنتج وتقارير الأخطاء ومقترحات المساهمة.',
   'Security reports should follow the private reporting process described in SECURITY.md.':
     'اتبع التقارير الخاصة الموضحة في `SECURITY.md` للإبلاغ عن مشكلات الأمان.',
   'Page not found': 'الصفحة غير موجودة',

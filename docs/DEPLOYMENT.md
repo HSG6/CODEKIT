@@ -6,7 +6,7 @@ The repository includes `vercel.json` with the Vite build command and `apps/web/
 
 ### Import the repository
 
-1. Create a Vercel project from `HSG6/CodeKit`.
+1. Create a Vercel project from `HSG6/CODEKIT`.
 2. Use the detected Vite framework settings.
 3. Keep the build command as `pnpm --filter @codekit/web build`.
 4. Set the output directory to `apps/web/dist`.
