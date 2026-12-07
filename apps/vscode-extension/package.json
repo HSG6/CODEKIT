@@ -1,0 +1,96 @@
+{
+  "name": "codekit-vscode",
+  "displayName": "CodeKit",
+  "description": "Lightweight CodeKit utilities and workspace access from VS Code.",
+  "type": "module",
+  "version": "0.1.0",
+  "publisher": "HSG6",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/HSG6/CodeKit"
+  },
+  "engines": {
+    "vscode": "^1.95.0"
+  },
+  "categories": [
+    "Other",
+    "Formatters"
+  ],
+  "activationEvents": [
+    "onCommand:codekit.openWorkspace",
+    "onCommand:codekit.generateUuid",
+    "onCommand:codekit.encodeBase64",
+    "onCommand:codekit.decodeBase64",
+    "onCommand:codekit.inspectJson",
+    "onCommand:codekit.generateCommitMessage"
+  ],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "codekit.openWorkspace",
+        "title": "CodeKit: Open Web Workspace"
+      },
+      {
+        "command": "codekit.generateUuid",
+        "title": "CodeKit: Generate UUID"
+      },
+      {
+        "command": "codekit.encodeBase64",
+        "title": "CodeKit: Encode Selection as Base64"
+      },
+      {
+        "command": "codekit.decodeBase64",
+        "title": "CodeKit: Decode Selection from Base64"
+      },
+      {
+        "command": "codekit.inspectJson",
+        "title": "CodeKit: Inspect JSON Selection"
+      },
+      {
+        "command": "codekit.generateCommitMessage",
+        "title": "CodeKit: Generate Commit Message"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "codekit.generateUuid",
+        "key": "ctrl+alt+u",
+        "mac": "cmd+alt+u"
+      }
+    ],
+    "configuration": {
+      "title": "CodeKit",
+      "properties": {
+        "codekit.workspaceUrl": {
+          "type": "string",
+          "default": "https://codekit.dev",
+          "description": "CodeKit web workspace URL."
+        },
+        "codekit.aiEndpoint": {
+          "type": "string",
+          "default": "",
+          "description": "Optional trusted AI endpoint for commit messages."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run src",
+    "lint": "eslint src --max-warnings=0",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "package": "npx @vscode/vsce package --no-dependencies"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.95.0",
+    "@types/node": "^24.10.0",
+    "@typescript-eslint/eslint-plugin": "^8.46.3",
+    "@typescript-eslint/parser": "^8.46.3",
+    "@eslint/js": "^9.39.1",
+    "eslint": "^9.39.1",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.8"
+  }
+}

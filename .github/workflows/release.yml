@@ -1,0 +1,27 @@
+name: Release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  build-extension:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 11
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm --filter codekit-vscode build
+      - run: pnpm --filter codekit-vscode test
+      - run: pnpm --filter codekit-vscode package
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: apps/vscode-extension/*.vsix
+          generate_release_notes: true

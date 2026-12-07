@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">CodeKit — Everything developers need. One powerful workspace.</title>
+  <desc id="desc">CodeKit social preview image</desc>
+  <defs>
+    <radialGradient id="g" cx="80%" cy="15%" r="75%"><stop offset="0" stop-color="#315f4d"/><stop offset="1" stop-color="#12352a"/></radialGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff" stop-opacity=".1"/><stop offset="1" stop-color="#ffffff" stop-opacity=".035"/></linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <circle cx="1040" cy="80" r="330" fill="#A5C9B4" opacity=".08"/>
+  <rect x="74" y="70" width="72" height="72" rx="19" fill="#EAF3EE"/>
+  <path d="M92 87h36v9h-24v7h20v9h-20v7h24v9H92z" fill="#194535"/>
+  <circle cx="129" cy="83" r="7" fill="#78B797"/>
+  <text x="166" y="124" fill="#F4FAF6" font-family="Inter,Segoe UI,sans-serif" font-size="50" font-weight="700" letter-spacing="-1.8">CodeKit</text>
+  <text x="76" y="267" fill="#F4FAF6" font-family="Inter,Segoe UI,sans-serif" font-size="62" font-weight="700" letter-spacing="-2.5">Everything developers need.</text>
+  <text x="76" y="340" fill="#A5C9B4" font-family="Inter,Segoe UI,sans-serif" font-size="62" font-weight="700" letter-spacing="-2.5">One powerful workspace.</text>
+  <text x="79" y="397" fill="#B8CBC0" font-family="Inter,Segoe UI,sans-serif" font-size="22">Code · GitHub · Packages · APIs · Security · Design · AI</text>
+  <g transform="translate(760 176)">
+    <rect width="360" height="280" rx="24" fill="url(#panel)" stroke="#A5C9B4" stroke-opacity=".25"/>
+    <circle cx="28" cy="30" r="5" fill="#E88E8E"/><circle cx="47" cy="30" r="5" fill="#E9C878"/><circle cx="66" cy="30" r="5" fill="#79C797"/>
+    <rect x="28" y="64" width="304" height="40" rx="10" fill="#0C2A20" opacity=".62"/>
+    <circle cx="49" cy="84" r="6" fill="#78B797"/><rect x="66" y="79" width="160" height="10" rx="5" fill="#EAF3EE" opacity=".78"/>
+    <rect x="28" y="124" width="145" height="125" rx="15" fill="#0C2A20" opacity=".38"/>
+    <rect x="190" y="124" width="142" height="58" rx="15" fill="#A5C9B4" opacity=".22"/>
+    <rect x="190" y="194" width="142" height="55" rx="15" fill="#EAF3EE" opacity=".13"/>
+  </g>
+  <text x="76" y="568" fill="#91A99B" font-family="Inter,Segoe UI,sans-serif" font-size="17">github.com/HSG6/CodeKit</text>
+</svg>

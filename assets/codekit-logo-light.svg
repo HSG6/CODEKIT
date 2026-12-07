@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="64" viewBox="0 0 220 64" role="img" aria-labelledby="title desc">
+  <title id="title">CodeKit</title><desc id="desc">CodeKit developer workspace logo for dark backgrounds</desc>
+  <rect x="4" y="8" width="48" height="48" rx="13" fill="#EAF3EE"/>
+  <path d="M15 20h25v7H23v5h14v7H23v5h17v7H15z" fill="#194535"/>
+  <circle cx="43" cy="17" r="5" fill="#78B797"/>
+  <text x="66" y="43" fill="#F7F9F7" font-family="Inter,Segoe UI,sans-serif" font-size="31" font-weight="700" letter-spacing="-1.2">CodeKit</text>
+</svg>

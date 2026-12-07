@@ -1,0 +1,16 @@
+:root {
+  --ck-color-primary: #245c49;
+  --ck-color-primary-dark: #194535;
+  --ck-color-bg: #f7f9f7;
+  --ck-color-surface: #ffffff;
+  --ck-color-text: #18251f;
+  --ck-color-muted: #758078;
+  --ck-color-border: #e6ece7;
+  --ck-color-soft: #eaf3ee;
+  --ck-color-accent: #a5c9b4;
+  --ck-radius-sm: 8px;
+  --ck-radius-md: 12px;
+  --ck-radius-lg: 16px;
+  --ck-shadow-sm: 0 2px 10px rgba(25, 69, 53, 0.05);
+  --ck-shadow-md: 0 12px 40px rgba(25, 69, 53, 0.08);
+}

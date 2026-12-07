@@ -1,0 +1,1963 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://codekit.dev/en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar" />
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar" />
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/about" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/about" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/about" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/about" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/ai</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/ai" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/ai" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/ai</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/ai" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/ai" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/apis</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/apis" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/apis" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/apis</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/apis" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/apis" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/changelog</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/changelog" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/changelog" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/changelog</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/changelog" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/changelog" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/contact" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/contact" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/contact" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/contact" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/contributing</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/contributing" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/contributing" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/contributing</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/contributing" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/contributing" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/design</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/design" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/design" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/design</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/design" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/design" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/docs</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/docs" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/docs" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/docs</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/docs" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/docs" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/extensions</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/extensions" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/extensions" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/extensions</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/extensions" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/extensions" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/github</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/github" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/github" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/github</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/github" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/github" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/open-source</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/open-source" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/open-source" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/open-source</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/open-source" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/open-source" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/packages</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/packages" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/packages" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/packages</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/packages" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/packages" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/privacy" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/privacy" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/privacy" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/privacy" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/roadmap</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/roadmap" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/roadmap" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/roadmap</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/roadmap" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/roadmap" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/security</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/security" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/security" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/security</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/security" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/security" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/terms" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/terms" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/terms" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/terms" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools" />
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools" />
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/ai-code-explainer</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/ai-code-explainer" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/ai-code-explainer" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/ai-code-explainer</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/ai-code-explainer" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/ai-code-explainer" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/ai-code-review</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/ai-code-review" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/ai-code-review" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/ai-code-review</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/ai-code-review" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/ai-code-review" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/ai-commit-message</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/ai-commit-message" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/ai-commit-message" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/ai-commit-message</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/ai-commit-message" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/ai-commit-message" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/ai-readme</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/ai-readme" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/ai-readme" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/ai-readme</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/ai-readme" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/ai-readme" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/api-client</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/api-client" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/api-client" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/api-client</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/api-client" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/api-client" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/base32-decoder</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/base32-decoder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/base32-decoder" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/base32-decoder</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/base32-decoder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/base32-decoder" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/base32-encoder</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/base32-encoder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/base32-encoder" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/base32-encoder</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/base32-encoder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/base32-encoder" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/base64-decoder</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/base64-decoder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/base64-decoder" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/base64-decoder</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/base64-decoder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/base64-decoder" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/base64-encoder</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/base64-encoder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/base64-encoder" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/base64-encoder</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/base64-encoder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/base64-encoder" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/base64url-decoder</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/base64url-decoder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/base64url-decoder" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/base64url-decoder</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/base64url-decoder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/base64url-decoder" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/base64url-encoder</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/base64url-encoder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/base64url-encoder" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/base64url-encoder</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/base64url-encoder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/base64url-encoder" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/bookmarklet-builder</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/bookmarklet-builder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/bookmarklet-builder" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/bookmarklet-builder</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/bookmarklet-builder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/bookmarklet-builder" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/code-comparison</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/code-comparison" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/code-comparison" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/code-comparison</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/code-comparison" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/code-comparison" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/code-diff</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/code-diff" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/code-diff" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/code-diff</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/code-diff" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/code-diff" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/code-statistics</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/code-statistics" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/code-statistics" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/code-statistics</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/code-statistics" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/code-statistics" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/color-palette</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/color-palette" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/color-palette" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/color-palette</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/color-palette" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/color-palette" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/contrast-checker</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/contrast-checker" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/contrast-checker" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/contrast-checker</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/contrast-checker" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/contrast-checker" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/crc32-generator</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/crc32-generator" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/crc32-generator" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/crc32-generator</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/crc32-generator" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/crc32-generator" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/cron-builder</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/cron-builder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/cron-builder" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/cron-builder</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/cron-builder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/cron-builder" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/css-formatter</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/css-formatter" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/css-formatter" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/css-formatter</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/css-formatter" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/css-formatter" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/css-minifier</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/css-minifier" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/css-minifier" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/css-minifier</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/css-minifier" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/css-minifier" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/csv-to-json</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/csv-to-json" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/csv-to-json" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/csv-to-json</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/csv-to-json" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/csv-to-json" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/curl-generator</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/curl-generator" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/curl-generator" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/curl-generator</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/curl-generator" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/curl-generator" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/docker-compose-validator</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/docker-compose-validator" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/docker-compose-validator" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/docker-compose-validator</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/docker-compose-validator" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/docker-compose-validator" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/duration-formatter</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/duration-formatter" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/duration-formatter" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/duration-formatter</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/duration-formatter" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/duration-formatter" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/duration-parser</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/duration-parser" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/duration-parser" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/duration-parser</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/duration-parser" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/duration-parser" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/env-validator</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/env-validator" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/env-validator" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/env-validator</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/env-validator" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/env-validator" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/environment-diff</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/environment-diff" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/environment-diff" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/environment-diff</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/environment-diff" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/environment-diff" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/file-size-converter</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/file-size-converter" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/file-size-converter" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/file-size-converter</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/file-size-converter" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/file-size-converter" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/git-command-builder</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/git-command-builder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/git-command-builder" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/git-command-builder</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/git-command-builder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/git-command-builder" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/github-actions</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/github-actions" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/github-actions" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/github-actions</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/github-actions" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/github-actions" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/github-contributors</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/github-contributors" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/github-contributors" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/github-contributors</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/github-contributors" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/github-contributors" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/github-events</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/github-events" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/github-events" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/github-events</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/github-events" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/github-events" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/github-profile-analyzer</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/github-profile-analyzer" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/github-profile-analyzer" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/github-profile-analyzer</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/github-profile-analyzer" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/github-profile-analyzer" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/github-releases</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/github-releases" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/github-releases" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/github-releases</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/github-releases" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/github-releases" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/github-repository-analyzer</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/github-repository-analyzer" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/github-repository-analyzer" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/github-repository-analyzer</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/github-repository-analyzer" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/github-repository-analyzer" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/github-search</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/github-search" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/github-search" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/github-search</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/github-search" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/github-search" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/github-user-search</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/github-user-search" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/github-user-search" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/github-user-search</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/github-user-search" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/github-user-search" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/gitignore-generator</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/gitignore-generator" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/gitignore-generator" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/gitignore-generator</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/gitignore-generator" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/gitignore-generator" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/good-first-issues</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/good-first-issues" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/good-first-issues" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/good-first-issues</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/good-first-issues" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/good-first-issues" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/gradient-builder</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/gradient-builder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/gradient-builder" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/gradient-builder</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/gradient-builder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/gradient-builder" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/graphql-playground</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/graphql-playground" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/graphql-playground" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/graphql-playground</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/graphql-playground" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/graphql-playground" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/hash-generator</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/hash-generator" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/hash-generator" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/hash-generator</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/hash-generator" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/hash-generator" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/headers-inspector</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/headers-inspector" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/headers-inspector" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/headers-inspector</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/headers-inspector" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/headers-inspector" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/hex-decoder</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/hex-decoder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/hex-decoder" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/hex-decoder</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/hex-decoder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/hex-decoder" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/hex-encoder</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/hex-encoder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/hex-encoder" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/hex-encoder</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/hex-encoder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/hex-encoder" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/hmac-sha256</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/hmac-sha256" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/hmac-sha256" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/hmac-sha256</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/hmac-sha256" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/hmac-sha256" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/html-entity-decoder</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/html-entity-decoder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/html-entity-decoder" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/html-entity-decoder</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/html-entity-decoder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/html-entity-decoder" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/html-entity-encoder</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/html-entity-encoder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/html-entity-encoder" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/html-entity-encoder</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/html-entity-encoder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/html-entity-encoder" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/html-formatter</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/html-formatter" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/html-formatter" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/html-formatter</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/html-formatter" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/html-formatter" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/http-method-reference</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/http-method-reference" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/http-method-reference" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/http-method-reference</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/http-method-reference" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/http-method-reference" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/ipv4-validator</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/ipv4-validator" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/ipv4-validator" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/ipv4-validator</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/ipv4-validator" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/ipv4-validator" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/isbn-validator</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/isbn-validator" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/isbn-validator" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/isbn-validator</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/isbn-validator" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/isbn-validator" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/javascript-formatter</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/javascript-formatter" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/javascript-formatter" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/javascript-formatter</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/javascript-formatter" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/javascript-formatter" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/javascript-minifier</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/javascript-minifier" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/javascript-minifier" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/javascript-minifier</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/javascript-minifier" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/javascript-minifier" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/json-diff</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/json-diff" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/json-diff" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/json-diff</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/json-diff" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/json-diff" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/json-formatter</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/json-formatter" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/json-formatter" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/json-formatter</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/json-formatter" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/json-formatter" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/json-merge-patch</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/json-merge-patch" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/json-merge-patch" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/json-merge-patch</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/json-merge-patch" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/json-merge-patch" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/json-minifier</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/json-minifier" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/json-minifier" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/json-minifier</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/json-minifier" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/json-minifier" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/json-path</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/json-path" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/json-path" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/json-path</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/json-path" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/json-path" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/json-pointer</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/json-pointer" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/json-pointer" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/json-pointer</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/json-pointer" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/json-pointer" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/json-string-escaper</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/json-string-escaper" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/json-string-escaper" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/json-string-escaper</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/json-string-escaper" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/json-string-escaper" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/json-string-unescaper</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/json-string-unescaper" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/json-string-unescaper" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/json-string-unescaper</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/json-string-unescaper" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/json-string-unescaper" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/json-to-csv</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/json-to-csv" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/json-to-csv" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/json-to-csv</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/json-to-csv" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/json-to-csv" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/json-to-jsonl</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/json-to-jsonl" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/json-to-jsonl" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/json-to-jsonl</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/json-to-jsonl" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/json-to-jsonl" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/json-to-toml</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/json-to-toml" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/json-to-toml" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/json-to-toml</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/json-to-toml" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/json-to-toml" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/json-to-xml</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/json-to-xml" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/json-to-xml" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/json-to-xml</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/json-to-xml" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/json-to-xml" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/json-to-yaml</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/json-to-yaml" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/json-to-yaml" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/json-to-yaml</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/json-to-yaml" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/json-to-yaml" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/json-validator</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/json-validator" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/json-validator" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/json-validator</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/json-validator" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/json-validator" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/jsonl-to-json</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/jsonl-to-json" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/jsonl-to-json" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/jsonl-to-json</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/jsonl-to-json" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/jsonl-to-json" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/jwt-decoder</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/jwt-decoder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/jwt-decoder" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/jwt-decoder</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/jwt-decoder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/jwt-decoder" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/jwt-inspector</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/jwt-inspector" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/jwt-inspector" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/jwt-inspector</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/jwt-inspector" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/jwt-inspector" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/line-counter</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/line-counter" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/line-counter" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/line-counter</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/line-counter" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/line-counter" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/luhn-validator</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/luhn-validator" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/luhn-validator" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/luhn-validator</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/luhn-validator" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/luhn-validator" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/mac-address-normalizer</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/mac-address-normalizer" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/mac-address-normalizer" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/mac-address-normalizer</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/mac-address-normalizer" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/mac-address-normalizer" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/markdown-editor</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/markdown-editor" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/markdown-editor" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/markdown-editor</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/markdown-editor" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/markdown-editor" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/markdown-previewer</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/markdown-previewer" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/markdown-previewer" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/markdown-previewer</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/markdown-previewer" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/markdown-previewer" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/markdown-slug</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/markdown-slug" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/markdown-slug" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/markdown-slug</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/markdown-slug" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/markdown-slug" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/mime-type-reference</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/mime-type-reference" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/mime-type-reference" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/mime-type-reference</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/mime-type-reference" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/mime-type-reference" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/npm-dependencies</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/npm-dependencies" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/npm-dependencies" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/npm-dependencies</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/npm-dependencies" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/npm-dependencies" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/npm-downloads</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/npm-downloads" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/npm-downloads" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/npm-downloads</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/npm-downloads" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/npm-downloads" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/npm-license</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/npm-license" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/npm-license" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/npm-license</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/npm-license" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/npm-license" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/npm-package-explorer</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/npm-package-explorer" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/npm-package-explorer" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/npm-package-explorer</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/npm-package-explorer" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/npm-package-explorer" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/npm-package-search</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/npm-package-search" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/npm-package-search" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/npm-package-search</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/npm-package-search" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/npm-package-search" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/npm-vulnerability-scanner</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/npm-vulnerability-scanner" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/npm-vulnerability-scanner" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/npm-vulnerability-scanner</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/npm-vulnerability-scanner" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/npm-vulnerability-scanner" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/open-source-trending</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/open-source-trending" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/open-source-trending" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/open-source-trending</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/open-source-trending" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/open-source-trending" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/osv-scanner</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/osv-scanner" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/osv-scanner" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/osv-scanner</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/osv-scanner" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/osv-scanner" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/password-strength</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/password-strength" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/password-strength" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/password-strength</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/password-strength" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/password-strength" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/regex-explainer</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/regex-explainer" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/regex-explainer" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/regex-explainer</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/regex-explainer" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/regex-explainer" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/regex-replace</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/regex-replace" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/regex-replace" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/regex-replace</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/regex-replace" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/regex-replace" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/regex-tester</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/regex-tester" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/regex-tester" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/regex-tester</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/regex-tester" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/regex-tester" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/roman-numeral-converter</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/roman-numeral-converter" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/roman-numeral-converter" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/roman-numeral-converter</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/roman-numeral-converter" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/roman-numeral-converter" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/secret-scanner</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/secret-scanner" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/secret-scanner" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/secret-scanner</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/secret-scanner" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/secret-scanner" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/semver-compare</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/semver-compare" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/semver-compare" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/semver-compare</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/semver-compare" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/semver-compare" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/snippet-library</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/snippet-library" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/snippet-library" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/snippet-library</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/snippet-library" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/snippet-library" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/spdx-license-reference</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/spdx-license-reference" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/spdx-license-reference" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/spdx-license-reference</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/spdx-license-reference" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/spdx-license-reference" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/sql-formatter</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/sql-formatter" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/sql-formatter" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/sql-formatter</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/sql-formatter" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/sql-formatter" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/status-codes</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/status-codes" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/status-codes" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/status-codes</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/status-codes" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/status-codes" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/svg-optimizer</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/svg-optimizer" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/svg-optimizer" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/svg-optimizer</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/svg-optimizer" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/svg-optimizer" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/svg-to-jsx</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/svg-to-jsx" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/svg-to-jsx" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/svg-to-jsx</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/svg-to-jsx" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/svg-to-jsx" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/text-redactor</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/text-redactor" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/text-redactor" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/text-redactor</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/text-redactor" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/text-redactor" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/timestamp-converter</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/timestamp-converter" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/timestamp-converter" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/timestamp-converter</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/timestamp-converter" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/timestamp-converter" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/toml-formatter</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/toml-formatter" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/toml-formatter" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/toml-formatter</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/toml-formatter" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/toml-formatter" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/toml-to-json</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/toml-to-json" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/toml-to-json" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/toml-to-json</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/toml-to-json" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/toml-to-json" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/typescript-formatter</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/typescript-formatter" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/typescript-formatter" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/typescript-formatter</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/typescript-formatter" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/typescript-formatter" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/ulid-generator</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/ulid-generator" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/ulid-generator" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/ulid-generator</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/ulid-generator" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/ulid-generator" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/unicode-escape</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/unicode-escape" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/unicode-escape" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/unicode-escape</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/unicode-escape" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/unicode-escape" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/unicode-unescape</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/unicode-unescape" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/unicode-unescape" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/unicode-unescape</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/unicode-unescape" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/unicode-unescape" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/unix-permissions-converter</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/unix-permissions-converter" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/unix-permissions-converter" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/unix-permissions-converter</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/unix-permissions-converter" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/unix-permissions-converter" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/url-decoder</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/url-decoder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/url-decoder" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/url-decoder</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/url-decoder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/url-decoder" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/url-encoder</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/url-encoder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/url-encoder" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/url-encoder</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/url-encoder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/url-encoder" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/url-query-builder</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/url-query-builder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/url-query-builder" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/url-query-builder</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/url-query-builder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/url-query-builder" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/url-query-parser</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/url-query-parser" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/url-query-parser" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/url-query-parser</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/url-query-parser" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/url-query-parser" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/url-slug</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/url-slug" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/url-slug" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/url-slug</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/url-slug" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/url-slug" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/user-agent-parser</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/user-agent-parser" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/user-agent-parser" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/user-agent-parser</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/user-agent-parser" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/user-agent-parser" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/uuid-generator</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/uuid-generator" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/uuid-generator" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/uuid-generator</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/uuid-generator" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/uuid-generator" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/vscode-search</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/vscode-search" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/vscode-search" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/vscode-search</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/vscode-search" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/vscode-search" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/xml-formatter</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/xml-formatter" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/xml-formatter" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/xml-formatter</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/xml-formatter" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/xml-formatter" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/xml-to-json</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/xml-to-json" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/xml-to-json" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/xml-to-json</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/xml-to-json" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/xml-to-json" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/yaml-formatter</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/yaml-formatter" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/yaml-formatter" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/yaml-formatter</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/yaml-formatter" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/yaml-formatter" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/tools/yaml-to-json</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/yaml-to-json" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/yaml-to-json" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/tools/yaml-to-json</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/tools/yaml-to-json" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/tools/yaml-to-json" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/en/workspace</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/workspace" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/workspace" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://codekit.dev/ar/workspace</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codekit.dev/en/workspace" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://codekit.dev/ar/workspace" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>
