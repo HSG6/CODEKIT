@@ -84,13 +84,13 @@
     "package": "npx @vscode/vsce package --no-dependencies"
   },
   "devDependencies": {
-    "@types/vscode": "^1.95.0",
-    "@types/node": "^24.10.0",
-    "@typescript-eslint/eslint-plugin": "^8.46.3",
-    "@typescript-eslint/parser": "^8.46.3",
-    "@eslint/js": "^9.39.1",
-    "eslint": "^9.39.1",
-    "typescript": "^5.9.3",
-    "vitest": "^4.0.8"
+    "@types/vscode": "^1.150.0",
+    "@types/node": "^26.6.12",
+    "@typescript-eslint/eslint-plugin": "^8.76.0",
+    "@typescript-eslint/parser": "^8.76.0",
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
   }
 }
