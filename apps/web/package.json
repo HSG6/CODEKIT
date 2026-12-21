@@ -16,11 +16,11 @@
   "dependencies": {
     "@codekit/core": "workspace:*",
     "@codekit/shared-types": "workspace:*",
-    "@tanstack/react-query": "^5.90.2",
-    "lucide-react": "^0.468.0",
+    "@tanstack/react-query": "^5.108.8",
+    "lucide-react": "^1.94.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
-    "react-router-dom": "^7.9.5",
+    "react-router-dom": "^7.18.8",
     "semver": "^7.7.3"
   },
   "devDependencies": {
